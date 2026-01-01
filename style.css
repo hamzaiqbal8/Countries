@@ -1,0 +1,232 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Commissioner", sans-serif;
+    background-color: var(--bg-body);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+    background-color: var(--header-bgc);
+    padding: 1.25rem 3rem;
+    box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.1);
+}
+
+.header_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.35rem;
+    color: var(--text);
+}
+
+.theme-btn {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+    color: var(--text);
+}
+
+:root {
+    --bg-body: #FAFAFA;
+    --header-bgc: white;
+    --card-bg: white;
+    --border: #30363d;
+    --bg: #0f172a;
+    --card-bg: #1e293b;
+    --text: black;
+    --text-dim: #94a3b8;
+}
+
+body.dark-mode {
+    --header-bgc: #2B3741;
+    --text: white;
+    --bg-body: #222E37;
+}
+
+
+
+main {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+    color: var(--text);
+}
+
+.search-sort_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search {
+    background-color: var(--header-bgc);
+    padding: 0 1rem;
+    border-radius: 0.75rem;
+    font-size: 1.25rem;
+    color: grey;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+
+
+}
+
+input {
+    background: none;
+    border: none;
+    padding: 1rem;
+    font-size: 1.25rem;
+    width: 100%;
+    color: grey;
+    width: 400px;
+}
+
+.filter-sort_wrapper {
+    position: relative;
+    display: inline-block;
+    width: 220px;
+    filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.05));
+}
+
+
+#sortOption {
+    width: 100%;
+    padding: 0.75rem 2.5rem 0.75rem 1rem;
+    font-size: 1.25rem;
+    border: 1px solid #e0e0e0;
+    background-color: var(--header-bgc);
+    color: var(--text);
+    border-radius: 8px;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    transition: all 0.3s ease;
+}
+
+#sortOption:hover {
+    border-color: #6366f1;
+    background-color: var(--header-bgc);
+}
+
+#sortOption:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px (var(--text));
+}
+
+.filter-sort_wrapper::after {
+    content: "";
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #666;
+    pointer-events: none;
+    transition: transform 0.3s ease;
+}
+
+#sortOption option {
+    padding: 1rem;
+    background-color: var(--header-bgc);
+    color: var(--text);
+}
+
+
+
+.countries-card_wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 20px;
+    width: 100%;
+    overflow: hidden;
+    row-gap: 4rem;
+}
+
+
+.country {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+}
+.country:hover {
+    transform: translateY(-5px); 
+}
+
+.country_wrapper {
+    background-color: var(--header-bgc);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-radius: 1rem;
+    height: 100%; 
+    overflow: hidden;
+
+}
+
+.country-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem 1.5rem 3.25rem 1.5rem;
+
+}
+
+.country-name {
+    font-size: 1.55rem;
+    font-weight: 600;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.info-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+}
+
+.info-wrap p {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.info-wrap span {
+    font-size: 1.15rem;
+}
+
+.country-image {
+    width: 100%;
+    height: 180px; 
+    flex-shrink: 0;
+}
+
+.country-image img {
+    border-radius: 1rem;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}

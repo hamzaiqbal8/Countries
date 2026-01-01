@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Commissioner:wght@100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=League+Spartan:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="body.dark-mode">
+    <div class="countries">
+      <div class="countries_wrapper">
+        <header>
+          <div class="header_wrapper">
+            <div class="logo">
+              <h2>where in the world</h2>
+            </div>
+            <button id="theme-toggle" class="theme-btn">
+              <i class="fa-regular fa-moon"></i>
+              <span>Dark Mode</span>
+            </button>
+          </div>
+        </header>
+
+        <main>
+          <div class="search-sort">
+            <div class="search-sort_wrapper">
+              <div class="search">
+                <i class="fa-solid fa-magnifying-glass-location"></i>
+                <input
+                  type="text"
+                  id="search-input"
+                  placeholder="Search for a Country..."
+                />
+              </div>
+              <div class="filter-sort">
+                <div class="filter-sort_wrapper">
+                  <select id="sortOption">
+                    <option value="filter">Filter By Region</option>
+                    <option value="Africa">Africa</option>
+                    <option value="Americas">Americas</option>
+                    <option value="Asia">Asia</option>
+                    <option value="Europe">Europe</option>
+                    <option value="Oceania">Oceania</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="countries-card">
+            <div class="countries-card_wrapper"></div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
